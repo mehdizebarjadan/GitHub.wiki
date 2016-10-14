@@ -1,5 +1,7 @@
 * [Home](https://github.com/mehdizebarjadan/GitHub) > [Pages](https://github.com/mehdizebarjadan/GitHub/wiki) > 
 
+***
+
 # **Embed Video and Image**  
 It's not possible to embed videos directly, but you can put an image which links to a youtube video:
 ```
@@ -15,3 +17,6 @@ To get the video thumbnail of any YouTube Video: http://www.get-youtube-thumbnai
 [![Bungee Jump Video](https://github.com/mehdizebarjadan/GitHub/blob/master/images/BungeeJump.png)]
 (https://www.youtube.com/watch?v=j_F9huuQ3hE)
 ```
+
+***
+* [Home](https://github.com/mehdizebarjadan/GitHub) > [Pages](https://github.com/mehdizebarjadan/GitHub/wiki) > 

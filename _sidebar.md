@@ -8,6 +8,3 @@
 * Two-2
 * Two-3
 
-#Topic one-1
-#Topic one-2
-#Topic one-3

@@ -7,7 +7,7 @@ It's not possible to embed videos directly, but you can put an image which links
 
 To get the video thumbnail of any YouTube Video: http://www.get-youtube-thumbnail.com/
   
-[![Bungee Jump Video](https://github.com/mehdizebarjadan/GitHub/blob/master/images/BungeeJump.png)]
+[![Bungee Jump Video](https://github.com/mehdizebarjadan/GitHub/blob/master/images/GreatCanadianBungee.png)]
 (https://www.youtube.com/watch?v=j_F9huuQ3hE)
 ```
 [![Bungee Jump Video](https://github.com/mehdizebarjadan/GitHub/blob/master/images/BungeeJump.png)]

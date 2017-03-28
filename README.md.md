@@ -1,3 +1,10 @@
+###  [Home](https://github.com/mehdizebarjadan/GitHub/wiki)   > [Ruby](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Ruby-language) > Intro
+[🔙](https://github.com/mehdizebarjadan/GitHub)    
+
+
+
+
+
 #  [🔙](https://github.com/mehdizebarjadan/GitHub) :small_red_triangle_down: **Embed Video and Image**  
 It's not possible to embed videos directly, but you can put an image which links to a youtube video:
 ```

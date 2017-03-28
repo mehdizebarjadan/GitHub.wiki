@@ -10,5 +10,5 @@ GitHub is a **Git repository hosting service**, but it has many features.
 
 While Git is a command line tool, GitHub has a Web-based graphical interface. It also provides access control and several collaboration features, such as wikis and basic task management tools for every project.
 
-
+* [Basic Terminal Commands for Linux](https://github.com/mehdizebarjadan/GitHub/wiki/Basic-Terminal-Commands-for-Linux)
 * [Embed Video and Image](https://github.com/mehdizebarjadan/GitHub/wiki/Embed-Video-and-Image)

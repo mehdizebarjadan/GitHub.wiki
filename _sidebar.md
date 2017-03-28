@@ -7,25 +7,9 @@
 [**Fundamentals**]()   
 
 
-[![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/Rails02.png)](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-framework)      
-# [Rails](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-framework)
+[![](https://github.com/mehdizebarjadan/GitHub/blob/master/images/github-social-coding.png)]()      
+# [GitHub]()
 
-[**Setting Up**](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-Setting%20Up)   
-[**Models**](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-Models)   
-[**Controllers and Views**](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-Controllers-and-Views)   
-
-
-
-*** 
-
-# GitHub
-**GitHub**
-* [Embed Video and Image](https://github.com/mehdizebarjadan/GitHub/wiki/README.md)
-* [One-2](#Topic one-2)
-* [One-3](#Topic one-3)
-
-# Topic Two
-* Two-1
-* Two-2
-* Two-3
+[**Setting Up**]()   
+   
 

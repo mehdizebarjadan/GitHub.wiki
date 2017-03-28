@@ -1,6 +1,6 @@
 [🔙](https://github.com/mehdizebarjadan/GitHub) 
 
-![](https://github.com/mehdizebarjadan/GitHub/blob/master/images/GitHub-Banner.jpg)
+![](https://github.com/mehdizebarjadan/GitHub/blob/master/images/GitHub-Diagram-01.png)
 
 ## Git & GitHub
 

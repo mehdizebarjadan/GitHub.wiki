@@ -1,4 +1,4 @@
-###  [Home](https://github.com/mehdizebarjadan/GitHub/wiki)   > [Ruby](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Ruby-language) > Intro
+###  [Home](https://github.com/mehdizebarjadan/GitHub/wiki)   > Embed Video and Image   
 [🔙](https://github.com/mehdizebarjadan/GitHub)    
 
 

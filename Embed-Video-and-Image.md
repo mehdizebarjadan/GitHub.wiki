@@ -5,7 +5,7 @@
 
 
 
-#  [🔙](https://github.com/mehdizebarjadan/GitHub) :small_red_triangle_down: **Embed Video and Image**  
+ 
 It's not possible to embed videos directly, but you can put an image which links to a youtube video:
 ```
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)]

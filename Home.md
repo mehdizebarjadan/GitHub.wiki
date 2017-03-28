@@ -1,19 +1,14 @@
-[🔙](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails) 
+[🔙](https://github.com/mehdizebarjadan/GitHub) 
 
-![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/ruby_banner.jpg)
+![](https://github.com/mehdizebarjadan/GitHub/blob/master/images/GitHub-Banner.jpg)
 
-## Welcome to Ruby on Rails
+## Git & GitHub
 
-The Ruby on Rails split up into two main sections: [Ruby language](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Ruby-language) , [Rails framework](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-framework)
+**Git** is version control that allows us to keep track of the changes that have been made to our projects, to roll back to previous versions and current versions, to easily collaborate with our friends and coworkers, and to add new features to our projects without having to change its current status. Although Git is not the only version control system out there, we use it as it is one of the most popular methods.
 
-However, to utilize these two things together fully, we need a firm understanding of MVC, ORM, and [OOP](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/OOP).
+GitHub is a **Git repository hosting service**, but it has many features.   
 
+While Git is a command line tool, GitHub has a Web-based graphical interface. It also provides access control and several collaboration features, such as wikis and basic task management tools for every project.
 
-***
-
-#  [🔙](https://github.com/mehdizebarjadan/GitHub)
 
 * [Embed Video and Image](https://github.com/mehdizebarjadan/GitHub/wiki/README.md)
-
-#Topic one-2
-#Topic one-3
